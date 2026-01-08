@@ -1,0 +1,34 @@
+# Build output
+bin/
+obj/
+
+# NuGet packages
+/packages/
+
+# Rider
+.idea/
+riderModule.iml
+/.idea/
+/_ReSharper.Caches/
+
+# VS Code (om du råkar öppna projektet där)
+.vscode/
+
+# Visual Studio (om du växlar editor)
+.vs/
+
+# User-specific files
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# SQLite (om du använder lokala databaser)
+*.db
+*.db-shm
+*.db-wal
