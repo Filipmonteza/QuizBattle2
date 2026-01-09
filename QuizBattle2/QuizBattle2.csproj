@@ -7,4 +7,13 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+      <Folder Include="src\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Content Include="src\Console\QuizBatle2.Console.csproj" />
+      <Content Include="src\Domain\QuizBattle2.Domain.csproj" />
+    </ItemGroup>
+
 </Project>
